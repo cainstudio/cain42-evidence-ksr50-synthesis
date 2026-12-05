@@ -1,0 +1,122 @@
+{
+ "best_fixed_regret": 0.1925,
+ "best_fixed_evals": 400,
+ "beam": {
+  "1": {
+   "regret": 0.3415,
+   "evals": 41,
+   "ratio_to_best": 1.774,
+   "program": [
+    [
+     "always",
+     "ensemble"
+    ]
+   ]
+  },
+  "2": {
+   "regret": 0.1942,
+   "evals": 62,
+   "ratio_to_best": 1.009,
+   "program": [
+    [
+     "low",
+     "restart"
+    ],
+    [
+     "always",
+     "ensemble"
+    ]
+   ]
+  },
+  "3": {
+   "regret": 0.1943,
+   "evals": 83,
+   "ratio_to_best": 1.009,
+   "program": [
+    [
+     "low",
+     "restart"
+    ],
+    [
+     "always",
+     "ensemble"
+    ]
+   ]
+  },
+  "5": {
+   "regret": 0.1929,
+   "evals": 125,
+   "ratio_to_best": 1.002,
+   "program": [
+    [
+     "low",
+     "restart"
+    ],
+    [
+     "always",
+     "ensemble"
+    ]
+   ]
+  },
+  "8": {
+   "regret": 0.1932,
+   "evals": 188,
+   "ratio_to_best": 1.004,
+   "program": [
+    [
+     "low",
+     "restart"
+    ],
+    [
+     "always",
+     "ensemble"
+    ]
+   ]
+  },
+  "10": {
+   "regret": 0.1924,
+   "evals": 230,
+   "ratio_to_best": 1.0,
+   "program": [
+    [
+     "low",
+     "restart"
+    ],
+    [
+     "always",
+     "ensemble"
+    ]
+   ]
+  },
+  "15": {
+   "regret": 0.1927,
+   "evals": 335,
+   "ratio_to_best": 1.001,
+   "program": [
+    [
+     "low",
+     "restart"
+    ],
+    [
+     "always",
+     "ensemble"
+    ]
+   ]
+  },
+  "20": {
+   "regret": 0.1936,
+   "evals": 440,
+   "ratio_to_best": 1.006,
+   "program": [
+    [
+     "low",
+     "restart"
+    ],
+    [
+     "always",
+     "ensemble"
+    ]
+   ]
+  }
+ }
+}

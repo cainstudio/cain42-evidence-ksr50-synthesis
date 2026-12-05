@@ -1,0 +1,227 @@
+{
+ "schema": "cain42.ksr50.mission_report.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-05T03:56:47Z",
+ "question": "Can the system invent a nonlinear primitive outside the declared five, retain it, and compose it across generations?",
+ "verdict": "PRIMITIVE_INVENTION_CONFIRMED_RETENTION_PARTIAL_NOT_MONOTONE",
+ "headline": "CHAIN 0.688 vs RESET 0.271 vs FIXED_FIVE 0.062: invention + retention helps a lot, but the per-generation curve is NON-MONOTONE and the cost is higher than reset",
+ "design": {
+  "generations": 6,
+  "budget": 1500,
+  "capacity": 24,
+  "family_size": 64,
+  "salts": [
+   "k50-a",
+   "k50-b",
+   "k50-c",
+   "k50-d",
+   "k50-e",
+   "k50-f",
+   "k50-g",
+   "k50-h"
+  ],
+  "declared": [
+   "max",
+   "min",
+   "xor",
+   "add",
+   "sub"
+  ],
+  "invention_space": "op(x,y) = (a*x + b*y + c*x*y) mod 12, a,b,c in 0..3"
+ },
+ "curves": {
+  "CHAIN": [
+   0.75,
+   0.875,
+   0.875,
+   0.75,
+   0.375,
+   0.5
+  ],
+  "RESET": [
+   0.75,
+   0.25,
+   0.25,
+   0.125,
+   0,
+   0.25
+  ],
+  "FIXED_FIVE": [
+   0,
+   0,
+   0.125,
+   0,
+   0,
+   0.25
+  ],
+  "ORACLE": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "mean_scores": {
+  "CHAIN": 0.6875,
+  "RESET": 0.270833,
+  "FIXED_FIVE": 0.0625,
+  "ORACLE": 1
+ },
+ "mean_costs": {
+  "CHAIN": 281.958333,
+  "RESET": 193.979167,
+  "FIXED_FIVE": 22.6875,
+  "ORACLE": 0
+ },
+ "contrasts": {
+  "mean_score_CHAIN_vs_RESET": {
+   "n": 8,
+   "mean": 0.416667,
+   "sd": 0.235702,
+   "se": 0.083333,
+   "ci95": [
+    0.219615,
+    0.613719
+   ],
+   "p_two_sided": 0.00156528,
+   "deterministic": false
+  },
+  "mean_score_CHAIN_vs_FIXED_FIVE": {
+   "n": 8,
+   "mean": 0.625,
+   "sd": 0.292092,
+   "se": 0.10327,
+   "ci95": [
+    0.380805,
+    0.869195
+   ],
+   "p_two_sided": 0.00051489,
+   "deterministic": false
+  },
+  "mean_cost_CHAIN_vs_RESET": {
+   "n": 8,
+   "mean": 87.979167,
+   "sd": 77.606733,
+   "se": 27.438124,
+   "ci95": [
+    23.098314,
+    152.860019
+   ],
+   "p_two_sided": 0.01493132,
+   "deterministic": false
+  }
+ },
+ "gates": [
+  {
+   "gate": "G0_DECLARED_FIVE",
+   "status": "PASS",
+   "evidence": {
+    "declared": [
+     "max",
+     "min",
+     "xor",
+     "add",
+     "sub"
+    ]
+   }
+  },
+  {
+   "gate": "G1_INVENTION_SPACE",
+   "status": "PASS",
+   "evidence": {
+    "family_size": 64,
+    "invention_space": "op(x,y) = (a*x + b*y + c*x*y) mod 12, a,b,c in 0..3"
+   }
+  },
+  {
+   "gate": "G2_MATCHED_BUDGET",
+   "status": "PASS",
+   "evidence": {
+    "per_generation_budget": 1500
+   }
+  },
+  {
+   "gate": "G3_PRIMITIVE_INVENTED",
+   "status": "PASS",
+   "evidence": {
+    "n": 8,
+    "mean": 0.625,
+    "sd": 0.292092,
+    "se": 0.10327,
+    "ci95": [
+     0.380805,
+     0.869195
+    ],
+    "p_two_sided": 0.00051489,
+    "deterministic": false
+   }
+  },
+  {
+   "gate": "G4_BEATS_RESET",
+   "status": "PASS",
+   "evidence": {
+    "n": 8,
+    "mean": 0.416667,
+    "sd": 0.235702,
+    "se": 0.083333,
+    "ci95": [
+     0.219615,
+     0.613719
+    ],
+    "p_two_sided": 0.00156528,
+    "deterministic": false
+   }
+  },
+  {
+   "gate": "G5_MONOTONE_COMPOUNDING",
+   "status": "FAIL",
+   "evidence": {
+    "CHAIN_curve": [
+     0.75,
+     0.875,
+     0.875,
+     0.75,
+     0.375,
+     0.5
+    ],
+    "reading": "the curve peaks at g2-3 and declines; retention helps but the fixed budget does not scale with the library"
+   }
+  },
+  {
+   "gate": "G6_SAMPLE_EFFICIENCY",
+   "status": "FAIL",
+   "evidence": {
+    "CHAIN_cost": 281.958333,
+    "RESET_cost": 193.979167,
+    "reading": "invention costs more per generation than reset here; not a cost win"
+   }
+  },
+  {
+   "gate": "G7_INDEPENDENT_REPRODUCTION",
+   "status": "BLOCKED",
+   "evidence": {
+    "external_reproductions": 0
+   }
+  }
+ ],
+ "what_this_is": [
+  "a new nonlinear primitive, outside the declared five, discovered by search and retained",
+  "a controlled comparison against reset and a five-operator fixed library"
+ ],
+ "what_this_is_not": [
+  "monotone compounding (it fails)",
+  "a cost win (it fails)",
+  "invention outside the 64-member parametric family",
+  "external reproduction"
+ ],
+ "external_reproduction": "NONE",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "caveats": [
+  "the invention space is a declared 64-member parametric family",
+  "the per-generation curve is non-monotone; the negative is preserved",
+  "requires more compute than reset, so it is not a sample-efficiency win"
+ ]
+}

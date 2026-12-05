@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.ksr50.gates.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "gates": [
+  {
+   "gate": "G0_DECLARED_FIVE",
+   "status": "PASS",
+   "evidence": {
+    "declared": [
+     "max",
+     "min",
+     "xor",
+     "add",
+     "sub"
+    ]
+   }
+  },
+  {
+   "gate": "G1_INVENTION_SPACE",
+   "status": "PASS",
+   "evidence": {
+    "family_size": 64,
+    "invention_space": "op(x,y) = (a*x + b*y + c*x*y) mod 12, a,b,c in 0..3"
+   }
+  },
+  {
+   "gate": "G2_MATCHED_BUDGET",
+   "status": "PASS",
+   "evidence": {
+    "per_generation_budget": 1500
+   }
+  },
+  {
+   "gate": "G3_PRIMITIVE_INVENTED",
+   "status": "PASS",
+   "evidence": {
+    "n": 8,
+    "mean": 0.625,
+    "sd": 0.292092,
+    "se": 0.10327,
+    "ci95": [
+     0.380805,
+     0.869195
+    ],
+    "p_two_sided": 0.00051489,
+    "deterministic": false
+   }
+  },
+  {
+   "gate": "G4_BEATS_RESET",
+   "status": "PASS",
+   "evidence": {
+    "n": 8,
+    "mean": 0.416667,
+    "sd": 0.235702,
+    "se": 0.083333,
+    "ci95": [
+     0.219615,
+     0.613719
+    ],
+    "p_two_sided": 0.00156528,
+    "deterministic": false
+   }
+  },
+  {
+   "gate": "G5_MONOTONE_COMPOUNDING",
+   "status": "FAIL",
+   "evidence": {
+    "CHAIN_curve": [
+     0.75,
+     0.875,
+     0.875,
+     0.75,
+     0.375,
+     0.5
+    ],
+    "reading": "the curve peaks at g2-3 and declines; retention helps but the fixed budget does not scale with the library"
+   }
+  },
+  {
+   "gate": "G6_SAMPLE_EFFICIENCY",
+   "status": "FAIL",
+   "evidence": {
+    "CHAIN_cost": 281.958333,
+    "RESET_cost": 193.979167,
+    "reading": "invention costs more per generation than reset here; not a cost win"
+   }
+  },
+  {
+   "gate": "G7_INDEPENDENT_REPRODUCTION",
+   "status": "BLOCKED",
+   "evidence": {
+    "external_reproductions": 0
+   }
+  }
+ ]
+}

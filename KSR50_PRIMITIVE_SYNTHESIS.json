@@ -1,0 +1,1296 @@
+{
+ "schema": "cain42.ksr50.primitive_synthesis.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "design": {
+  "generations": 6,
+  "budget": 1500,
+  "capacity": 24,
+  "family_size": 64,
+  "salts": [
+   "k50-a",
+   "k50-b",
+   "k50-c",
+   "k50-d",
+   "k50-e",
+   "k50-f",
+   "k50-g",
+   "k50-h"
+  ],
+  "declared": [
+   "max",
+   "min",
+   "xor",
+   "add",
+   "sub"
+  ],
+  "invention_space": "op(x,y) = (a*x + b*y + c*x*y) mod 12, a,b,c in 0..3"
+ },
+ "summary": {
+  "CHAIN": {
+   "mean_score": 0.6875,
+   "mean_cost": 281.958333,
+   "curve": [
+    0.75,
+    0.875,
+    0.875,
+    0.75,
+    0.375,
+    0.5
+   ]
+  },
+  "RESET": {
+   "mean_score": 0.270833,
+   "mean_cost": 193.979167,
+   "curve": [
+    0.75,
+    0.25,
+    0.25,
+    0.125,
+    0,
+    0.25
+   ]
+  },
+  "FIXED_FIVE": {
+   "mean_score": 0.0625,
+   "mean_cost": 22.6875,
+   "curve": [
+    0,
+    0,
+    0.125,
+    0,
+    0,
+    0.25
+   ]
+  },
+  "ORACLE": {
+   "mean_score": 1,
+   "mean_cost": 0,
+   "curve": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "rows": [
+  {
+   "arm": "CHAIN",
+   "salt": "k50-a",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 47
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 269
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 377
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 426
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 3
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 350
+    }
+   ],
+   "mean_score": 0.666667,
+   "mean_cost": 245.333333
+  },
+  {
+   "arm": "RESET",
+   "salt": "k50-a",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 47
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 147
+    }
+   ],
+   "mean_score": 0.166667,
+   "mean_cost": 216.333333
+  },
+  {
+   "arm": "FIXED_FIVE",
+   "salt": "k50-a",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 20
+    }
+   ],
+   "mean_score": 0,
+   "mean_cost": 20
+  },
+  {
+   "arm": "ORACLE",
+   "salt": "k50-a",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 0
+    }
+   ],
+   "mean_score": 1,
+   "mean_cost": 0
+  },
+  {
+   "arm": "CHAIN",
+   "salt": "k50-b",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 31
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 413
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 513
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 136
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 39
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 1141
+    }
+   ],
+   "mean_score": 0.666667,
+   "mean_cost": 378.833333
+  },
+  {
+   "arm": "RESET",
+   "salt": "k50-b",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 31
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 145
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 276
+    }
+   ],
+   "mean_score": 0.166667,
+   "mean_cost": 213.333333
+  },
+  {
+   "arm": "FIXED_FIVE",
+   "salt": "k50-b",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 20
+    }
+   ],
+   "mean_score": 0,
+   "mean_cost": 20
+  },
+  {
+   "arm": "ORACLE",
+   "salt": "k50-b",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 0
+    }
+   ],
+   "mean_score": 1,
+   "mean_cost": 0
+  },
+  {
+   "arm": "CHAIN",
+   "salt": "k50-c",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 51
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 13
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 2
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 160
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 95
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 33
+    }
+   ],
+   "mean_score": 0.166667,
+   "mean_cost": 59
+  },
+  {
+   "arm": "RESET",
+   "salt": "k50-c",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 51
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 8
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 8
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 35
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 276
+    }
+   ],
+   "mean_score": 0.166667,
+   "mean_cost": 109
+  },
+  {
+   "arm": "FIXED_FIVE",
+   "salt": "k50-c",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 8
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 2
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 80
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 80
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 80
+    }
+   ],
+   "mean_score": 0.166667,
+   "mean_cost": 45
+  },
+  {
+   "arm": "ORACLE",
+   "salt": "k50-c",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 0
+    }
+   ],
+   "mean_score": 1,
+   "mean_cost": 0
+  },
+  {
+   "arm": "CHAIN",
+   "salt": "k50-d",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 76
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 109
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 592
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 567
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 4
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 361
+    }
+   ],
+   "mean_score": 0.666667,
+   "mean_cost": 284.833333
+  },
+  {
+   "arm": "RESET",
+   "salt": "k50-d",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 76
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 62
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 263
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 276
+    }
+   ],
+   "mean_score": 0.333333,
+   "mean_cost": 204.833333
+  },
+  {
+   "arm": "FIXED_FIVE",
+   "salt": "k50-d",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 20
+    }
+   ],
+   "mean_score": 0,
+   "mean_cost": 20
+  },
+  {
+   "arm": "ORACLE",
+   "salt": "k50-d",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 0
+    }
+   ],
+   "mean_score": 1,
+   "mean_cost": 0
+  },
+  {
+   "arm": "CHAIN",
+   "salt": "k50-e",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 79
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 395
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 89
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 217
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 590
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 13
+    }
+   ],
+   "mean_score": 1,
+   "mean_cost": 230.5
+  },
+  {
+   "arm": "RESET",
+   "salt": "k50-e",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 79
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 35
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 8
+    }
+   ],
+   "mean_score": 0.5,
+   "mean_cost": 158.333333
+  },
+  {
+   "arm": "FIXED_FIVE",
+   "salt": "k50-e",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 8
+    }
+   ],
+   "mean_score": 0.166667,
+   "mean_cost": 18
+  },
+  {
+   "arm": "ORACLE",
+   "salt": "k50-e",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 0
+    }
+   ],
+   "mean_score": 1,
+   "mean_cost": 0
+  },
+  {
+   "arm": "CHAIN",
+   "salt": "k50-f",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 125
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 223
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 409
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 397
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 70
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 1141
+    }
+   ],
+   "mean_score": 0.666667,
+   "mean_cost": 394.166667
+  },
+  {
+   "arm": "RESET",
+   "salt": "k50-f",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 125
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 138
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 74
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 276
+    }
+   ],
+   "mean_score": 0.333333,
+   "mean_cost": 194.166667
+  },
+  {
+   "arm": "FIXED_FIVE",
+   "salt": "k50-f",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 20
+    }
+   ],
+   "mean_score": 0,
+   "mean_cost": 20
+  },
+  {
+   "arm": "ORACLE",
+   "salt": "k50-f",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 0
+    }
+   ],
+   "mean_score": 1,
+   "mean_cost": 0
+  },
+  {
+   "arm": "CHAIN",
+   "salt": "k50-g",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 208
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 100
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 449
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 7
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 948
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 61
+    }
+   ],
+   "mean_score": 0.666667,
+   "mean_cost": 295.5
+  },
+  {
+   "arm": "RESET",
+   "salt": "k50-g",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 208
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 33
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 11
+    }
+   ],
+   "mean_score": 0.333333,
+   "mean_cost": 180
+  },
+  {
+   "arm": "FIXED_FIVE",
+   "salt": "k50-g",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 11
+    }
+   ],
+   "mean_score": 0.166667,
+   "mean_cost": 18.5
+  },
+  {
+   "arm": "ORACLE",
+   "salt": "k50-g",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 0
+    }
+   ],
+   "mean_score": 1,
+   "mean_cost": 0
+  },
+  {
+   "arm": "CHAIN",
+   "salt": "k50-h",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 275
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 419
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 545
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 276
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 9
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 681
+    }
+   ],
+   "mean_score": 1,
+   "mean_cost": 367.5
+  },
+  {
+   "arm": "RESET",
+   "salt": "k50-h",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 275
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 276
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 276
+    }
+   ],
+   "mean_score": 0.166667,
+   "mean_cost": 275.833333
+  },
+  {
+   "arm": "FIXED_FIVE",
+   "salt": "k50-h",
+   "rows": [
+    {
+     "g": 1,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 2,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 3,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 4,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 5,
+     "score": 0,
+     "cost": 20
+    },
+    {
+     "g": 6,
+     "score": 0,
+     "cost": 20
+    }
+   ],
+   "mean_score": 0,
+   "mean_cost": 20
+  },
+  {
+   "arm": "ORACLE",
+   "salt": "k50-h",
+   "rows": [
+    {
+     "g": 1,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 2,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 3,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 4,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 5,
+     "score": 1,
+     "cost": 0
+    },
+    {
+     "g": 6,
+     "score": 1,
+     "cost": 0
+    }
+   ],
+   "mean_score": 1,
+   "mean_cost": 0
+  }
+ ]
+}

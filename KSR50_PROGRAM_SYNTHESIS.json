@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.ksr50.program_synthesis.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "space": {
+  "conditions": [
+   "always",
+   "ambiguous",
+   "low",
+   "b_high"
+  ],
+  "actions": [
+   "breadth",
+   "depth",
+   "two_stage",
+   "restart",
+   "ensemble"
+  ],
+  "depth1_programs": 20,
+  "depth2_programs": 400
+ },
+ "evaluations": {
+  "best_fixed": 400,
+  "chain": 40,
+  "reset": 40
+ },
+ "programs": {
+  "best_fixed": [
+   [
+    "low",
+    "restart"
+   ],
+   [
+    "always",
+    "ensemble"
+   ]
+  ],
+  "chain": [
+   [
+    "always",
+    "ensemble"
+   ],
+   [
+    "low",
+    "restart"
+   ]
+  ],
+  "reset": [
+   [
+    "b_high",
+    "ensemble"
+   ],
+   [
+    "always",
+    "ensemble"
+   ]
+  ]
+ },
+ "heldout_regret": {
+  "best_fixed": 0.19469,
+  "chain": 0.340428,
+  "reset": 0.341392
+ },
+ "chain_minus_best_fixed": 0.145738,
+ "chain_vs_best_fixed_ratio": 1.7486,
+ "sample_efficiency": 10.0,
+ "verdict": "CHAIN_WORSE_THAN_BEST_FIXED",
+ "model_calls": 0
+}

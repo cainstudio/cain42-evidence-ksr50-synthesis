@@ -1,0 +1,378 @@
+{
+ "schema": "cain42.ksr50.mission_report.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-05T03:49:07Z",
+ "question": "Does library learning (macro extraction) let the chain beat equal-compute uniform synthesis on held-out boolean targets?",
+ "headline": "NO: chain 0.75 vs fixed 0.796875 (-0.0469, CI includes 0, MDE 0.428); library synthesis is unstable and does not beat equal-compute uniform search.",
+ "means": {
+  "chain": 0.75,
+  "fixed": 0.796875
+ },
+ "contrast": {
+  "n": 8,
+  "mean_diff": -0.046875,
+  "sd_diff": 0.37163670336191806,
+  "se": 0.13139341654251283,
+  "t": -0.3567530340063379,
+  "df": 7,
+  "p": 0.7317884933625411,
+  "ci95": [
+   -0.35757105925605376,
+   0.26382105925605376
+  ],
+  "mde80": 0.42842845554581166,
+  "n_required_sesoi": 434,
+  "sesoi": 0.05,
+  "status": "UNDERPOWERED"
+ },
+ "runs": [
+  {
+   "seed": "ksr50-s0",
+   "chain": 1.0,
+   "fixed": 0.875,
+   "depth": 3,
+   "evaluated": 496,
+   "curve": [
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "macros": 4
+  },
+  {
+   "seed": "ksr50-s1",
+   "chain": 1.0,
+   "fixed": 0.875,
+   "depth": 4,
+   "evaluated": 496,
+   "curve": [
+    0.875,
+    0.875,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "macros": 4
+  },
+  {
+   "seed": "ksr50-s2",
+   "chain": 0.25,
+   "fixed": 1.0,
+   "depth": 4,
+   "evaluated": 496,
+   "curve": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "macros": 4
+  },
+  {
+   "seed": "ksr50-s3",
+   "chain": 0.25,
+   "fixed": 0.5,
+   "depth": 1,
+   "evaluated": 496,
+   "curve": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "macros": 2
+  },
+  {
+   "seed": "ksr50-s4",
+   "chain": 0.75,
+   "fixed": 0.75,
+   "depth": 3,
+   "evaluated": 496,
+   "curve": [
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75
+   ],
+   "macros": 4
+  },
+  {
+   "seed": "ksr50-s5",
+   "chain": 1.0,
+   "fixed": 0.875,
+   "depth": 2,
+   "evaluated": 496,
+   "curve": [
+    0.875,
+    0.875,
+    0.875,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "macros": 4
+  },
+  {
+   "seed": "ksr50-s6",
+   "chain": 1.0,
+   "fixed": 0.5,
+   "depth": 2,
+   "evaluated": 496,
+   "curve": [
+    1.0,
+    0.875,
+    0.875,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "macros": 4
+  },
+  {
+   "seed": "ksr50-s7",
+   "chain": 0.75,
+   "fixed": 1.0,
+   "depth": 3,
+   "evaluated": 496,
+   "curve": [
+    0.875,
+    0.875,
+    0.875,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75
+   ],
+   "macros": 4
+  }
+ ],
+ "gates": [
+  {
+   "gate": "G0_OPEN_ENDED_BOOLEAN_DSL",
+   "status": "PASS",
+   "evidence": "boolean formulas over 4 inputs; depth and structure synthesized"
+  },
+  {
+   "gate": "G1_LIBRARY_LEARNING",
+   "status": "PASS",
+   "evidence": "depth<=2 subtrees extracted from elites and reused as macros (4 per generation)"
+  },
+  {
+   "gate": "G2_BEATS_EQUAL_COMPUTE_FIXED",
+   "status": "FAIL",
+   "evidence": {
+    "n": 8,
+    "mean_diff": -0.046875,
+    "sd_diff": 0.37163670336191806,
+    "se": 0.13139341654251283,
+    "t": -0.3567530340063379,
+    "df": 7,
+    "p": 0.7317884933625411,
+    "ci95": [
+     -0.35757105925605376,
+     0.26382105925605376
+    ],
+    "mde80": 0.42842845554581166,
+    "n_required_sesoi": 434,
+    "sesoi": 0.05,
+    "status": "UNDERPOWERED"
+   },
+   "threshold": ">=0.05 with MDE80<=0.05"
+  },
+  {
+   "gate": "G3_SYNTHESIS_COMPOUNDS",
+   "status": "FAIL",
+   "evidence": {
+    "chain_curves": [
+     [
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      0.375,
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      0.875,
+      0.875,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+     ],
+     [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+     ],
+     [
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75
+     ],
+     [
+      0.875,
+      0.875,
+      0.875,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      1.0,
+      0.875,
+      0.875,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     [
+      0.875,
+      0.875,
+      0.875,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75,
+      0.75
+     ]
+    ],
+    "reading": "high variance; some seeds solve, others collapse; no reliable advantage"
+   },
+   "threshold": "descendant synthesis beats ancestor and fixed at equal compute"
+  },
+  {
+   "gate": "G4_INDEPENDENT_REPRODUCTION",
+   "status": "BLOCKED",
+   "evidence": {
+    "external_reproductions": 0
+   }
+  }
+ ],
+ "not_claimed": [
+  "AGI",
+  "established RSI",
+  "Level E",
+  "open-ended synthesis advantage",
+  "external reproduction"
+ ],
+ "external_reproduction": "NONE",
+ "model_calls": 0
+}

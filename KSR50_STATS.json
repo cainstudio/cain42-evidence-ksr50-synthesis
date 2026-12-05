@@ -1,0 +1,38 @@
+{
+ "mean_score_CHAIN_vs_RESET": {
+  "n": 8,
+  "mean": 0.416667,
+  "sd": 0.235702,
+  "se": 0.083333,
+  "ci95": [
+   0.219615,
+   0.613719
+  ],
+  "p_two_sided": 0.00156528,
+  "deterministic": false
+ },
+ "mean_score_CHAIN_vs_FIXED_FIVE": {
+  "n": 8,
+  "mean": 0.625,
+  "sd": 0.292092,
+  "se": 0.10327,
+  "ci95": [
+   0.380805,
+   0.869195
+  ],
+  "p_two_sided": 0.00051489,
+  "deterministic": false
+ },
+ "mean_cost_CHAIN_vs_RESET": {
+  "n": 8,
+  "mean": 87.979167,
+  "sd": 77.606733,
+  "se": 27.438124,
+  "ci95": [
+   23.098314,
+   152.860019
+  ],
+  "p_two_sided": 0.01493132,
+  "deterministic": false
+ }
+}
